@@ -1,0 +1,12 @@
+# Never commit credentials
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Logs (optional — remove this line if you want logs in git)
+logs/
